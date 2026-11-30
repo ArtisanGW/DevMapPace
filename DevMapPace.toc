@@ -4,7 +4,7 @@
 ## Author: Artisan
 ## Version: 1.0
 ## SavedVariables: DevMapPaceDB
-## Category: Private
+## Category: Unreleased Performance
 ## IconTexture: Interface\Icons\INV_Misc_Gear_01
 
 MapPace.lua
